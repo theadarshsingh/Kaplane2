@@ -1,0 +1,139 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sales Capacity Planner Design System - Modern & Professional */
+
+@layer base {
+  :root {
+    /* Core neutral palette */
+    --background: 0 0% 100%;
+    --foreground: 215 16% 25%;
+
+    /* Card system */
+    --card: 0 0% 100%;
+    --card-foreground: 215 16% 25%;
+
+    /* Popover system */
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 16% 25%;
+
+    /* Professional blue primary */
+    --primary: 217 91% 60%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 217 91% 65%;
+    --primary-muted: 217 91% 95%;
+
+    /* Sophisticated secondary */
+    --secondary: 215 14% 96%;
+    --secondary-foreground: 215 16% 25%;
+    --secondary-hover: 215 14% 92%;
+
+    /* Muted text system */
+    --muted: 215 14% 96%;
+    --muted-foreground: 215 13% 65%;
+
+    /* Accent system */
+    --accent: 215 14% 96%;
+    --accent-foreground: 215 16% 25%;
+
+    /* Status colors */
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --success-muted: 142 71% 95%;
+    
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --warning-muted: 38 92% 95%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --destructive-muted: 0 84% 95%;
+
+    /* Border system */
+    --border: 215 14% 89%;
+    --input: 215 14% 89%;
+    --ring: 217 91% 60%;
+
+    /* Radius system */
+    --radius: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+
+    /* Sidebar system */
+    --sidebar-background: 0 0% 99%;
+    --sidebar-foreground: 215 16% 25%;
+    --sidebar-primary: 217 91% 60%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 14% 96%;
+    --sidebar-accent-foreground: 215 16% 25%;
+    --sidebar-border: 215 14% 89%;
+    --sidebar-ring: 217 91% 60%;
+
+    /* Capacity-specific semantic colors */
+    --capacity-safe: 142 71% 45%;
+    --capacity-warning: 38 92% 50%;
+    --capacity-critical: 0 84% 60%;
+    --capacity-safe-bg: 142 71% 95%;
+    --capacity-warning-bg: 38 92% 95%;
+    --capacity-critical-bg: 0 84% 95%;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(215 14% 89% / 0.5);
+    --shadow-md: 0 4px 6px -1px hsl(215 14% 89% / 0.5);
+    --shadow-lg: 0 10px 15px -3px hsl(215 14% 89% / 0.3);
+    --shadow-xl: 0 20px 25px -5px hsl(215 14% 89% / 0.3);
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(217 91% 60%), hsl(217 91% 65%));
+    --gradient-muted: linear-gradient(135deg, hsl(215 14% 96%), hsl(0 0% 100%));
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
